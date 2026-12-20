@@ -1,5 +1,7 @@
 # BatchData MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-batchdataco-batchdata-mcp-server-af3a6006/badge.svg)](https://www.tensorblock.co/mcp/servers/github-batchdataco-batchdata-mcp-server-af3a6006)
+
 [BatchData](https://batchdata.io/) is an API-first U.S. real estate data platform. The **BatchData MCP Server** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants and agents look up properties, pull comparables, search properties, skip trace owners and contacts, check phone compliance, verify and geocode addresses, and use property datasets and investor buy boxes, using plain-language requests.
 
 | | |
